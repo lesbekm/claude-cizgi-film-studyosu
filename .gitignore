@@ -1,0 +1,8 @@
+production.json
+exports/
+**/draft/
+__pycache__/
+*.mp4
+*.wav
+.env
+.claude/settings.local.json

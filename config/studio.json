@@ -1,0 +1,44 @@
+{
+  "studio": "Copadam AI Cartoon Studio",
+  "content_language": "tr",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "loudness_lufs": -14,
+    "true_peak_db": -1
+  },
+  "paths": {
+    "blender": "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe",
+    "runtime": "C:/StudyoRuntime"
+  },
+  "costs": {
+    "gemini_veo": {
+      "unit": "clip",
+      "max_clip_seconds": 10,
+      "clips_per_5h_window": 5,
+      "percent_of_window_per_clip": 14,
+      "source": "Замер 18-19.12.2026 на подписке Pro; перед работой проверить страницу usage"
+    },
+    "elevenlabs_speech": {
+      "unit": "credit",
+      "credits_per_char": 1.0,
+      "source": "Оценка сверху для multilingual/v3; точную цену дает estimate_only"
+    },
+    "elevenlabs_music": {
+      "unit": "credit",
+      "credits_per_track": 1100,
+      "source": "Факт 25.12.2026: 1095 кредитов за трек"
+    },
+    "chatgpt_images": {
+      "unit": "image",
+      "credits": 0,
+      "source": "Входит в подписку, действует лимит сообщений"
+    }
+  },
+  "draft_voices": {
+    "note": "edge-tts: бесплатно, ТОЛЬКО черновик. Для публикации голоса делаются в ElevenLabs после согласия пользователя.",
+    "male": "tr-TR-AhmetNeural",
+    "female": "tr-TR-EmelNeural"
+  }
+}
